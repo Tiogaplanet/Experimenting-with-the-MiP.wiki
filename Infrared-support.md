@@ -2,7 +2,12 @@ Lately I've been trying to enable infrared (IR) support in the ProMini-Pack libr
 
 MiP is able to detect other MiPs and pass a unique identification number.  MiP is also able to switch into a mode that allows it to be controlled via IR however the IR command list is unknown.  Deciphering the IR commands to drive MiP will be a later experiment.
 
-According to WowWee's documentation, MiP is able to transmit two to four bytes of data to another MiP.  While much of the support for the feature is implemented, it still needs debugging.  Sending two bytes appears to work fine but sending three and four bytes causes unexpected results to appear at the receiving end for certain values.
+According to WowWee's documentation, MiP is able to transmit codes of two to four bytes in length to another MiP.  So far, the code for shooting, as used by the Battle game in the iPhone app, has been recorded.  That code is { 0x00, 0x00, 0xE8, 0x08 }.  Other codes may exist and will require comparison on between the sending and receiving MiPs to ensure they are valid.  Another experiment due up is to determine whether MiP can transmit raw data using the IR dongle code transmission mechanism.
+
+## Bench testing
+I connected a pair of MiP's to my workstation using the ProMini Pack and placed an Arduino-based IR recorder/decoder nearby.  The placement of the Arduino allowed me to verify that the sending MiP was sending an IR stream I expected.  Ensuring that the IR stream was right, I could then work on making sure that the receiving MiP was transmitting the correct data to the ProMini Pack via UART.
+
+![Bench test layout for testing IR support.](https://github.com/Tiogaplanet/Experimenting-with-the-MiP/raw/master/images/IMG-1825.JPG)
 
 ## Timings
 While implementing the IR support in the Arduino library I recording plenty of IR timing samples.
