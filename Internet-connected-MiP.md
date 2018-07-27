@@ -8,4 +8,4 @@ This is the project I've wanted to do most of all but first I needed to understa
 2. Change ProMini Pack's serial read and write mechanism to support the D1 mini. 
 
 ## References
-[Wemos D1 mini V3.0.0.0 schematic](https://wiki.wemos.cc/_media/products:d1:sch_d1_mini_v3.0.0.pdf)
+[Wemos D1 mini V3.0.0 schematic](https://wiki.wemos.cc/_media/products:d1:sch_d1_mini_v3.0.0.pdf)
