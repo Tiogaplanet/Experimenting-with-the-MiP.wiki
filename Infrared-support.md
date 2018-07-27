@@ -79,8 +79,16 @@ This is a capture of a shot from the left side of the iPhone app display.
 840	964	840	964	
 840
 ```
+## Valid codes
+Through a lot of trial and error, the following codes were found to be valid.
 
+```
+Two usable bytes:   { 0xNN, 0xNN }
+Three usable bytes: { 0x00-0x03, 0xNN, 0xNN } or { 0xNN, 0xNN, 0xFF }
+Four usable bytes:  { 0xNN, 0xNN, 0xFF, 0xFF } or { 0x00-0x03, 0x00-0x03, !0xFF, !0xFF }
+```
 ## References
 * [IR remote control decoder using Arduino](https://www.maxphi.com/ir-remote-control-decoder-using-arduino)
 * [Infrared remote control protocols](http://irq5.io/2012/07/27/infrared-remote-control-protocols-part-1/)
 * [Receiving and decoding IR](https://learn.adafruit.com/using-an-infrared-library/hardware-needed)
+* [Putty: Simple trick to log all session output by default](https://www.viktorious.nl/2013/01/14/putty-log-all-session-output/)
