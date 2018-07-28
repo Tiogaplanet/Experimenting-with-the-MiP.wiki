@@ -9,3 +9,4 @@ This is the project I've wanted to do most of all but first I needed to understa
 
 ## References
 [Wemos D1 mini V3.0.0 schematic](https://wiki.wemos.cc/_media/products:d1:sch_d1_mini_v3.0.0.pdf)
+[OTA Updates](https://github.com/esp8266/Arduino/tree/master/doc/ota_updates)
