@@ -12,6 +12,6 @@ I've made the connection between MiP and D1 mini clone.  Simple, really.  The Pl
 ![MiP connected to a D1 mini clone.](https://github.com/Tiogaplanet/Experimenting-with-the-MiP/raw/master/images/IMG-1828.jpg)
 
 ## References
-[Wemos D1 mini V3.0.0 schematic](https://wiki.wemos.cc/_media/products:d1:sch_d1_mini_v3.0.0.pdf)
-[OTA Updates](https://github.com/esp8266/Arduino/tree/master/doc/ota_updates)
-[Debugging over telnet for ESP8266](https://github.com/JoaoLopesF/RemoteDebug)
+* [Wemos D1 mini V3.0.0 schematic](https://wiki.wemos.cc/_media/products:d1:sch_d1_mini_v3.0.0.pdf)
+* [OTA Updates](https://github.com/esp8266/Arduino/tree/master/doc/ota_updates)
+* [Debugging over telnet for ESP8266](https://github.com/JoaoLopesF/RemoteDebug)
